@@ -1,0 +1,38 @@
+@import "tailwindcss";
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/600.css";
+@import "@fontsource/inter/700.css";
+@import "@fontsource/inter/800.css";
+@import "@fontsource/anton/400.css";
+
+/* Brand book p.14 palette. Default Tailwind colours are removed so nothing off-palette can be used. */
+@theme {
+  --color-*: initial;
+  --color-transparent: transparent;
+  --color-current: currentColor;
+  --color-mkh-red: #a11d20;
+  --color-ink: #111111;
+  --color-ink-soft: #141414;
+  --color-paper: #ffffff;
+  --color-wash: #f7f5f5;
+  --color-steel: #6e6e6e;
+  --color-line: #e3dede;
+
+  --font-sans: "Inter", Arial, sans-serif;
+  --font-display: "Anton", "Arial Narrow", Arial, sans-serif;
+
+  --radius-brand: 6px;
+  --ease-brand: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --default-transition-duration: 180ms;
+  --default-transition-timing-function: var(--ease-brand);
+}
+
+@layer base {
+  html { color: var(--color-ink); background: var(--color-paper); font-family: var(--font-sans); font-size: 16px; }
+  body { min-height: 100vh; -webkit-font-smoothing: antialiased; }
+  :focus-visible { outline: 2px solid var(--color-mkh-red); outline-offset: 2px; }
+  @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: 0ms !important; animation-duration: 0ms !important; } }
+}
+
+@utility font-display { font-family: var(--font-display); text-transform: uppercase; letter-spacing: 0.005em; font-weight: 400; }
+@utility red-rule { width: 64px; height: 4px; background: var(--color-mkh-red); }

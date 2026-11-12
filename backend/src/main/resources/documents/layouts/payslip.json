@@ -1,0 +1,336 @@
+{
+ "id": "mkh-payslip-v1",
+ "source": "payslip-sample.pdf (Canva, October 2026)",
+ "page": {
+  "width": 595.5,
+  "height": 842.25
+ },
+ "stationery": {
+  "under": "stationery/payslip-stationery-under.pdf",
+  "over": "stationery/payslip-stationery-over.pdf"
+ },
+ "fonts": {
+  "anton": "fonts/Anton-Regular.ttf",
+  "inter-bold": "fonts/Inter18pt-Bold.ttf",
+  "inter-medium": "fonts/Inter18pt-Medium.ttf",
+  "inter-extrabold": "fonts/Inter18pt-ExtraBold.ttf",
+  "crimson-bold": "fonts/CrimsonPro-Bold.ttf"
+ },
+ "slots": {
+  "subtitle": {
+   "font": "inter-bold",
+   "size": 11.0,
+   "color": "#ffffff",
+   "x": 301.78,
+   "y": 137.73,
+   "align": "center"
+  },
+  "employeeName": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 156.72,
+   "y": 166.01,
+   "align": "left",
+   "maxWidth": 125
+  },
+  "designation": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 156.72,
+   "y": 189.27,
+   "align": "left",
+   "maxWidth": 125
+  },
+  "cnic": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 156.72,
+   "y": 212.53,
+   "align": "left",
+   "maxWidth": 125
+  },
+  "employmentType": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 156.72,
+   "y": 235.79,
+   "align": "left",
+   "maxWidth": 125
+  },
+  "bank": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 156.72,
+   "y": 259.05,
+   "align": "left",
+   "maxWidth": 125
+  },
+  "totalDays": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 156.72,
+   "y": 282.31,
+   "align": "left",
+   "maxWidth": 125
+  },
+  "absentDays": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 156.72,
+   "y": 305.56,
+   "align": "left",
+   "maxWidth": 125
+  },
+  "employeeId": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 411.55,
+   "y": 168.17,
+   "align": "left",
+   "maxWidth": 137
+  },
+  "department": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 411.55,
+   "y": 191.43,
+   "align": "left",
+   "maxWidth": 137
+  },
+  "joiningDate": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 411.55,
+   "y": 214.69,
+   "align": "left",
+   "maxWidth": 137
+  },
+  "payDate": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 411.55,
+   "y": 237.95,
+   "align": "left",
+   "maxWidth": 137
+  },
+  "accountIban": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 411.55,
+   "y": 261.21,
+   "align": "left",
+   "maxWidth": 137
+  },
+  "paidDays": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 411.55,
+   "y": 284.47,
+   "align": "left",
+   "maxWidth": 137
+  },
+  "paymentMode": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 411.55,
+   "y": 307.73,
+   "align": "left",
+   "maxWidth": 137
+  },
+  "conveyanceLabel": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 49.66,
+   "y": 420.41,
+   "align": "left"
+  },
+  "basicSalary": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 286.1,
+   "y": 373.89,
+   "align": "right"
+  },
+  "houseRent": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 286.1,
+   "y": 397.15,
+   "align": "right"
+  },
+  "conveyance": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 286.1,
+   "y": 420.41,
+   "align": "right"
+  },
+  "medical": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 286.1,
+   "y": 447.34,
+   "align": "right"
+  },
+  "overtime": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 286.1,
+   "y": 470.6,
+   "align": "right"
+  },
+  "incomeTax": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 546.35,
+   "y": 373.89,
+   "align": "right"
+  },
+  "eobi": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 546.35,
+   "y": 397.15,
+   "align": "right"
+  },
+  "advanceRecovery": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 546.35,
+   "y": 420.41,
+   "align": "right"
+  },
+  "absentDeduction": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 546.35,
+   "y": 443.67,
+   "align": "right"
+  },
+  "otherDeductions": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 546.35,
+   "y": 466.93,
+   "align": "right"
+  },
+  "grossEarnings": {
+   "font": "inter-extrabold",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 288.77,
+   "y": 499.44,
+   "align": "right"
+  },
+  "totalDeductions": {
+   "font": "inter-extrabold",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 548.43,
+   "y": 499.44,
+   "align": "right"
+  },
+  "netPay": {
+   "font": "anton",
+   "size": 15.01,
+   "color": "#ffffff",
+   "x": 541.83,
+   "y": 543.88,
+   "align": "right"
+  },
+  "netPayWords": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 124.36,
+   "y": 573.29,
+   "align": "left",
+   "maxWidth": 420
+  },
+  "preparedByName": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 42.54,
+   "y": 655.38,
+   "align": "left",
+   "maxWidth": 240
+  },
+  "preparedByTitle": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 42.54,
+   "y": 669.64,
+   "align": "left",
+   "maxWidth": 240
+  },
+  "signatoryName": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 309.0,
+   "y": 642.79,
+   "align": "left",
+   "maxWidth": 240
+  },
+  "signatoryTitle": {
+   "font": "inter-medium",
+   "size": 9.5,
+   "color": "#1a1a1a",
+   "x": 309.0,
+   "y": 657.04,
+   "align": "left",
+   "maxWidth": 240
+  },
+  "footerCopyright": {
+   "font": "crimson-bold",
+   "size": 9.11,
+   "color": "#a11d20",
+   "x": 238.42,
+   "y": 773.55,
+   "align": "left"
+  },
+  "footerPage": {
+   "font": "crimson-bold",
+   "size": 9.11,
+   "color": "#a11d20",
+   "x": 550.86,
+   "y": 773.55,
+   "align": "left"
+  }
+ },
+ "constants": {
+  "subtitle": "Salary Slip for the Month of {month}",
+  "conveyanceLabel": "Conveyance Allowance",
+  "footerCopyright": "© {year} MKH Digital Solution Pvt-ltd",
+  "footerPage": "Page {page}",
+  "emptyAmount": "—",
+  "netPayWords": " {words}"
+ }
+}

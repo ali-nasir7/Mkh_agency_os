@@ -1,0 +1,14 @@
+# Files that run on the Linux VPS / in Linux containers must keep LF line endings even when edited on Windows.
+*.sh            text eol=lf
+Dockerfile      text eol=lf
+Caddyfile       text eol=lf
+*.yml           text eol=lf
+*.yaml          text eol=lf
+*.sql           text eol=lf
+.env*.example   text eol=lf
+*.pdf           binary
+*.png           binary
+*.woff          binary
+*.woff2         binary
+*.ttf           binary
+*.otf           binary

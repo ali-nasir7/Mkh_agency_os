@@ -1,0 +1,9 @@
+Hello [[${name}]],
+
+[[${count}]] retainer invoice drafts were created for the coming billing date. Review and issue them.
+
+Review drafts: [[${link}]]
+
+--
+MKH Digital Solution Private Limited
+mkhdigitalsolution.com

@@ -1,0 +1,9 @@
+Hello [[${clientName}]],
+
+Invoice [[${number}]] was due on [[${dueDate}]]. The outstanding balance is [[${balance}]].
+
+If you have already paid, reply with the payment reference and we will update our records.
+
+--
+MKH Digital Solution Private Limited
+mkhdigitalsolution.com

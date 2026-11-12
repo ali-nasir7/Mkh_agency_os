@@ -1,0 +1,9 @@
+Hello [[${name}]],
+
+The retainer [[${title}]] for [[${clientName}]] renews on [[${renewalDate}]].
+
+Open retainer: [[${link}]]
+
+--
+MKH Digital Solution Private Limited
+mkhdigitalsolution.com

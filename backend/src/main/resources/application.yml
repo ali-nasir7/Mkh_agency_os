@@ -1,0 +1,134 @@
+
+# Base configuration for every environment. Environment-specific values come from environment variables
+# (Spring Boot does NOT read .env files: the launcher or Docker Compose must export them).
+# Secrets have no defaults here. Production overrides live in application-prod.yml (SPRING_PROFILES_ACTIVE=prod).
+
+
+spring:
+  application:
+    name: mkh-agency-os
+  # Local secrets live in a git-ignored file (backend/config/application-local.yml); absent in Docker/production.
+  config:
+    import: optional:file:./config/application-local.yml,optional:file:./backend/config/application-local.yml
+
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5432/mkh_agency_os}
+    username: ${DB_USERNAME:mkhs}
+    password: ${DB_PASSWORD}
+    hikari:
+      maximum-pool-size: ${DB_POOL_SIZE:10}
+
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: none
+    properties:
+      hibernate.jdbc.time_zone: UTC
+
+  flyway:
+    enabled: true
+    clean-disabled: true
+    locations: classpath:db/migration
+
+  mail:
+    host: ${MAIL_HOST:smtp.gmail.com}
+    port: ${MAIL_PORT:587}
+    username: ${MAIL_USERNAME:mkhdigitalsolution@gmail.com}
+    password: ${MAIL_PASSWORD:}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+            required: true
+          connectiontimeout: 10000
+          timeout: 15000
+          writetimeout: 15000
+
+  servlet:
+    multipart:
+      max-file-size: 500MB
+      max-request-size: 510MB
+
+  jackson:
+    deserialization:
+      FAIL_ON_NULL_FOR_PRIMITIVES: false
+
+  threads:
+    virtual:
+      enabled: true
+
+  modulith:
+    events:
+      jdbc:
+        schema-initialization:
+          enabled: false
+      republish-outstanding-events-on-restart: true
+
+server:
+  address: 0.0.0.0
+  port: 8080
+  forward-headers-strategy: framework
+  error:
+    include-stacktrace: never
+    include-message: never
+
+management:
+  health:
+    mail:
+      enabled: false
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+
+springdoc:
+  api-docs:
+    path: /v3/api-docs
+    enabled: ${OPENAPI_ENABLED:true}
+  swagger-ui:
+    enabled: ${OPENAPI_ENABLED:true}
+
+app:
+  env: ${APP_ENV:dev}
+  base-url: ${APP_BASE_URL:http://localhost:5173}
+  cors-allowed-origins: ${APP_CORS_ALLOWED_ORIGINS:http://localhost:5173}
+
+  jwt:
+    signing-key: ${JWT_SIGNING_KEY}
+    access-ttl: 15m
+    refresh-ttl: 14d
+
+  mail:
+    enabled: ${APP_MAIL_ENABLED:true}
+    from: ${APP_MAIL_FROM:mkhdigitalsolution@gmail.com}
+    reply-to: ${APP_MAIL_REPLY_TO:}
+    capture-secrets: ${APP_MAIL_CAPTURE_SECRETS:false}
+    max-attempts: 5
+
+  files:
+    driver: ${FILE_STORAGE_DRIVER:local}
+    local-root: ${FILE_STORAGE_LOCAL_ROOT:./storage}
+    default-max-bytes: 26214400
+    deliverable-max-bytes: 524288000
+    proof-max-bytes: 10485760
+
+  accounts:
+    founder-email: ${FOUNDER_EMAIL:kashanmuhammad391@gmail.com}
+    founder-name: ${FOUNDER_NAME:MKH Digital Solution}
+    founder-initial-password: ${FOUNDER_INITIAL_PASSWORD:}
+    executive-account-email: ${EXECUTIVE_ACCOUNT_EMAIL:alinasir.cse@gmail.com}
+    invitation-ttl: 72h
+    password-reset-ttl: 30m
+    otp-ttl: 10m
+    # Break-glass: set to a NEW unique id (8-64 chars) to reset the existing Founder's password to
+    # FOUNDER_INITIAL_PASSWORD once at startup (must be changed at next sign-in). Unset it afterwards.
+    founder-password-recovery-id: ${FOUNDER_PASSWORD_RECOVERY_ID:}
+
+logging:
+  pattern:
+    console: "%d{yyyy-MM-dd'T'HH:mm:ss.SSSXXX} %-5level [%X{requestId:-}] %logger{36} - %msg%n"

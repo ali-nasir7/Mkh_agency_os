@@ -1,0 +1,5 @@
+{"title":"INVOICE","number":"211","issueDate":"07-11-2026","secondDateLabel":"DUE DATE:","secondDate":"14-11-2026",
+ "recipient":["Example Trading LLC","Ms. Sample Contact"],
+ "items":["Website development (Next.js, 8 pages)","2 × Meta ad creative set","Monthly Meta campaign management, November 2026","Product photography (20 SKUs)","Brand guideline document","Landing page copywriting with an intentionally very long description that must shrink or be cut","Video editing, 4 reels"],
+ "bank":{"title":"MKH DIGITAL SOLUTION PVT LTD","number":"04007903090603","iban":"PK45HABB0004007903090603","name":"HABIB BANK LIMITED (HBL)"},
+ "totals":[["Tax","USD 0.00"],["TOTAL","USD 2,450.00"],["Paid","USD 1,000.00"],["Balance","USD 1,450.00"]],"year":"2026"}

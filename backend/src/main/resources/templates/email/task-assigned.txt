@@ -1,0 +1,9 @@
+Hello [[${name}]],
+
+You have been assigned [[${taskTitle}]] in [[${projectName}]]. Due: [[${dueDate}]].
+
+Open task: [[${link}]]
+
+--
+MKH Digital Solution Private Limited
+mkhdigitalsolution.com

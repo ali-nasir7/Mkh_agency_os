@@ -1,0 +1,11 @@
+Hello [[${name}]],
+
+You have been invited to MKH Agency OS, where the team runs projects, tasks and client work.
+
+Set your password with the button below. The link works once and expires in [[${hours}]] hours.
+
+Set up my account: [[${link}]]
+
+--
+MKH Digital Solution Private Limited
+mkhdigitalsolution.com

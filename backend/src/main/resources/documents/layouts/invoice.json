@@ -1,0 +1,157 @@
+{
+ "id": "mkh-invoice-v1",
+ "source": "INVOICE_TO_FORMISS.pdf (Canva, 19-10-2026)",
+ "page": {
+  "width": 595.5,
+  "height": 842.25
+ },
+ "stationery": {
+  "under": "stationery/invoice-stationery-under.pdf",
+  "over": "stationery/invoice-stationery-over.pdf"
+ },
+ "fonts": {
+  "crimson-bold": "fonts/CrimsonPro-Bold.ttf",
+  "crimson-regular": "fonts/CrimsonPro-Regular.ttf"
+ },
+ "slots": {
+  "title": {
+   "font": "crimson-bold",
+   "size": 41.54,
+   "color": "#a11d20",
+   "x": 301.235,
+   "y": 138.48,
+   "align": "center"
+  },
+  "number": {
+   "font": "crimson-bold",
+   "size": 12.7,
+   "color": "#000000",
+   "x": 301.255,
+   "y": 160.59,
+   "align": "center"
+  },
+  "issueDate": {
+   "font": "crimson-bold",
+   "size": 13.6,
+   "color": "#a11d20",
+   "x": 490.12,
+   "y": 183.56,
+   "align": "left"
+  },
+  "secondDateLabel": {
+   "font": "crimson-bold",
+   "size": 13.6,
+   "color": "#000000",
+   "x": 404.54,
+   "y": 198.4,
+   "align": "left"
+  },
+  "secondDate": {
+   "font": "crimson-bold",
+   "size": 13.6,
+   "color": "#a11d20",
+   "x": 489.2,
+   "y": 198.4,
+   "align": "left",
+   "followsSlot": "secondDateLabel"
+  },
+  "recipientLine1": {
+   "font": "crimson-bold",
+   "size": 16.45,
+   "color": "#000000",
+   "x": 36.21,
+   "y": 213.35,
+   "align": "left",
+   "maxWidth": 350,
+   "uppercase": true
+  },
+  "recipientLine2": {
+   "font": "crimson-bold",
+   "size": 16.45,
+   "color": "#000000",
+   "x": 37.58,
+   "y": 232.57,
+   "align": "left",
+   "maxWidth": 350,
+   "uppercase": true
+  },
+  "thankYou": {
+   "font": "crimson-bold",
+   "size": 25.72,
+   "color": "#a11d20",
+   "x": 305.075,
+   "y": 600.73,
+   "align": "center"
+  },
+  "thankYouSub": {
+   "font": "crimson-bold",
+   "size": 20.63,
+   "color": "#000000",
+   "x": 309.64,
+   "y": 631.44,
+   "align": "center"
+  },
+  "footerCopyright": {
+   "font": "crimson-bold",
+   "size": 9.11,
+   "color": "#a11d20",
+   "x": 238.42,
+   "y": 765.2,
+   "align": "left"
+  },
+  "footerPage": {
+   "font": "crimson-bold",
+   "size": 9.11,
+   "color": "#a11d20",
+   "x": 550.86,
+   "y": 765.2,
+   "align": "left"
+  }
+ },
+ "lineItems": {
+  "font": "crimson-regular",
+  "size": 17.98,
+  "minSize": 13.0,
+  "color": "#000000",
+  "x": 39.55,
+  "maxWidth": 519.0,
+  "uppercase": true,
+  "baselines": [
+   293.87,
+   321.26,
+   349.94,
+   381.58,
+   410.26
+  ]
+ },
+ "totals": {
+  "x0": 405.33,
+  "x1": 563.08,
+  "firstTop": 437.84,
+  "height": 30.66,
+  "step": 33.67,
+  "maxBoxes": 4,
+  "fill": "#a11d20",
+  "label": {
+   "font": "crimson-bold",
+   "size": 15.05,
+   "color": "#ffffff",
+   "x": 409.82,
+   "baselineOffset": 20.14
+  },
+  "value": {
+   "font": "crimson-bold",
+   "size": 15.05,
+   "color": "#ffffff",
+   "rightX": 557.58,
+   "baselineOffset": 20.14,
+   "minSize": 10.0
+  }
+ },
+ "constants": {
+  "thankYou": "THANK YOU FOR YOUR BUSINESS!",
+  "thankYouSub": "Thank you for considering us as your digital partner.",
+  "footerCopyright": "© {year} MKH Digital Solution Pvt-ltd",
+  "footerPage": "Page {page}"
+ }
+}

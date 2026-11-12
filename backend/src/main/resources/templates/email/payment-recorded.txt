@@ -1,0 +1,9 @@
+Hello [[${clientName}]],
+
+We recorded your payment of [[${amount}]] for invoice [[${number}]] on [[${paymentDate}]].
+
+Balance remaining: [[${balance}]].
+
+--
+MKH Digital Solution Private Limited
+mkhdigitalsolution.com

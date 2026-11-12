@@ -1,0 +1,7 @@
+# Only pom.xml and src/ are copied into the image; keep secrets and build output out of the build context too.
+.env
+.env.*
+config/
+storage/
+target/
+*.log

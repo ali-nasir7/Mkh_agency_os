@@ -1,0 +1,9 @@
+Hello [[${name}]],
+
+A follow-up with [[${leadName}]] is due on [[${dueAt}]].
+
+Open lead: [[${link}]]
+
+--
+MKH Digital Solution Private Limited
+mkhdigitalsolution.com

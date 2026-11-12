@@ -1,0 +1,9 @@
+Hello [[${name}]],
+
+Confirm this address to activate access to MKH Agency OS. The link expires in 24 hours.
+
+Verify email: [[${link}]]
+
+--
+MKH Digital Solution Private Limited
+mkhdigitalsolution.com

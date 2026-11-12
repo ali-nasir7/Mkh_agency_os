@@ -1,0 +1,43 @@
+# --- Secrets and local config (never commit) ---
+.env
+.env.*
+!.env.example
+!.env.production.example
+*.pem
+*.key
+*.p12
+*.jks
+secrets/
+
+# --- Local runtime data ---
+storage/
+uploads/
+data/
+*.log
+logs/
+
+# --- Java / Maven ---
+backend/target/
+backend/.mvn/wrapper/maven-wrapper.jar
+*.class
+hs_err_pid*
+
+# --- Node / Vite ---
+frontend/node_modules/
+frontend/dist/
+frontend/coverage/
+frontend/playwright-report/
+frontend/test-results/
+frontend/.vite/
+
+# --- IDE / OS ---
+.idea/
+*.iml
+.vscode/*
+!.vscode/extensions.json
+.DS_Store
+Thumbs.db
+
+# --- Local Spring config with secrets (never commit) ---
+backend/config/application-local.yml
+**/application-local.yml

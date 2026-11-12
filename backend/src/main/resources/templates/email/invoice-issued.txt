@@ -1,0 +1,9 @@
+Hello [[${clientName}]],
+
+Invoice [[${number}]] for [[${total}]] is attached. It is due on [[${dueDate}]].
+
+Payment details are on the invoice. Reply to this email if anything needs correcting.
+
+--
+MKH Digital Solution Private Limited
+mkhdigitalsolution.com

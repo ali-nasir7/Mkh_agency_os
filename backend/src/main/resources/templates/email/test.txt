@@ -1,0 +1,7 @@
+This is a test email from MKH Agency OS, sent at [[${sentAt}]].
+
+If you can read this, email delivery works.
+
+--
+MKH Digital Solution Private Limited
+mkhdigitalsolution.com

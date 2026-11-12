@@ -1,0 +1,9 @@
+Hello [[${clientName}]],
+
+Your quotation [[${number}]] is attached. It is valid until [[${validUntil}]].
+
+Reply to this email to accept or to ask questions.
+
+--
+MKH Digital Solution Private Limited
+mkhdigitalsolution.com

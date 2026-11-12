@@ -1,0 +1,11 @@
+Hello [[${name}]],
+
+Your MKH Growth Partner account is ready. You can follow your projects, review deliverables and documents, see your invoices and payments, and message our team in one place.
+
+Set your password with the button below. The link works once and expires in [[${hours}]] hours.
+
+Set up my account: [[${link}]]
+
+--
+MKH Digital Solution Private Limited
+mkhdigitalsolution.com

@@ -1,0 +1,5 @@
+# Copy to application-local.yml (git-ignored) and fill in for local development. Never put real values in this example.
+DB_PASSWORD: ''
+JWT_SIGNING_KEY: ''          # openssl rand -base64 48
+FOUNDER_INITIAL_PASSWORD: '' # only used on an empty database or by a deliberate break-glass recovery
+MAIL_PASSWORD: ''            # Gmail App Password; leave empty with APP_MAIL_ENABLED=false

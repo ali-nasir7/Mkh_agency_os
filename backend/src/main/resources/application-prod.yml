@@ -1,0 +1,82 @@
+# Production profile. Activated by SPRING_PROFILES_ACTIVE=prod (set in infra/docker-compose.prod.yml).
+# Every value marked ${NAME} has NO default: the app refuses to start until it is supplied as an environment
+# variable. Docker Compose passes them from the --env-file (see .env.production.example); Spring Boot itself
+# never reads .env files. StartupChecks adds semantic checks (https base URL, CORS origins, JWT key length...).
+
+spring:
+  datasource:
+    url: ${DB_URL}
+    username: ${DB_USERNAME}
+    password: ${DB_PASSWORD}
+
+  jpa:
+    hibernate:
+      ddl-auto: none          # Flyway owns the schema; Hibernate never creates or alters tables
+    show-sql: false
+
+  flyway:
+    enabled: true
+    clean-disabled: true      # a stray "clean" can never wipe production
+    baseline-on-migrate: false
+    validate-on-migrate: true
+
+  mail:
+    host: ${MAIL_HOST}
+    port: ${MAIL_PORT}
+    username: ${MAIL_USERNAME}
+    password: ${MAIL_PASSWORD}
+
+server:
+  # Caddy (frontend/Caddyfile) terminates TLS and is the only published service; it overwrites
+  # X-Forwarded-For/-Proto/-Host for every request, so the backend can trust them.
+  forward-headers-strategy: framework
+  error:
+    include-stacktrace: never
+    include-message: never
+    include-binding-errors: never
+    include-exception: false
+    whitelabel:
+      enabled: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+      show-components: never
+  info:
+    env:
+      enabled: false
+
+springdoc:
+  api-docs:
+    enabled: false
+  swagger-ui:
+    enabled: false
+
+app:
+  env: prod
+  base-url: ${APP_BASE_URL}
+  cors-allowed-origins: ${APP_CORS_ALLOWED_ORIGINS}
+  jwt:
+    signing-key: ${JWT_SIGNING_KEY}
+  mail:
+    enabled: true
+    from: ${APP_MAIL_FROM}
+    capture-secrets: false
+  files:
+    driver: local
+    local-root: ${FILE_STORAGE_LOCAL_ROOT}
+  accounts:
+    founder-email: ${FOUNDER_EMAIL}
+    founder-name: ${FOUNDER_NAME}
+
+logging:
+  level:
+    root: INFO
+    org.springframework.security: WARN
+    org.hibernate.SQL: WARN
+    org.hibernate.orm.jdbc.bind: WARN

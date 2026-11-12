@@ -1,0 +1,11 @@
+# The image runs `npm ci` itself; never send local (Windows) node_modules, builds or env files to the builder.
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+.vite/
+e2e/
+.env
+.env.*
+*.log
